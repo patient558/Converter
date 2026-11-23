@@ -1,0 +1,9 @@
+# Ставятся одной командой: pip install -r requirements.txt
+Pillow>=11.3          # изображения
+PyMuPDF>=1.26         # PDF ↔ изображения, текст из PDF
+pillow-heif>=1.0      # фото HEIC/HEIF с iPhone
+PySide6>=6.10         # окно программы
+
+# Необязательные пакеты ставятся отдельно, по одному (см. README):
+#   pip install pdf2docx   — PDF → Word
+#   pip install rawpy      — RAW-снимки (можно заменить программой dcraw_emu из LibRaw)

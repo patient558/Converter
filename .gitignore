@@ -1,0 +1,15 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Build output / installers
+build/
+dist/
+*.exe
+*.spec
+
+# Local test files
+items/
